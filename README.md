@@ -21,6 +21,7 @@ Free in-browser tools you don't need to install. Most run client-side and never 
 - **[@userinfobot](https://t.me/userinfobot)** — DM it any message, get your numeric user ID back.
 - **[@RawDataBot](https://t.me/RawDataBot)** — add to a chat, posts the full chat metadata and message structure.
 - **[Telegram Web (k)](https://web.telegram.org/k/)** — the most powerful official web client. Useful for testing bot UIs across viewports.
+- **[Telegram Client API Swagger](https://fedorabakumets.github.io/mtproto-swagger/index-en.html)** — Browse Telegram MTProto methods, try requests in the browser, and download OpenAPI JSON in 15 languages.
 
 ## Bot frameworks
 
