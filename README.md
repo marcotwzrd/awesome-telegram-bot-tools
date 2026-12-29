@@ -66,6 +66,7 @@ Places to find, list, or promote bots and channels.
 
 - **[Fragment](https://fragment.com/)** — official auction for premium usernames, anonymous numbers, and TON-related assets.
 - **[Telegram Mini Apps store](https://t.me/tappshub)** — community-curated Mini Apps directory.
+- [@MainSMMBot](https://t.me/MainSMMBot?start=src_marcotwzrd) — Telegram SMM panel bot for channel admins, USDT only, min $1, reseller system and refill; this is our own bot.
 
 ## Official references
 
